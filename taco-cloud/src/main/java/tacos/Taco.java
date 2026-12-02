@@ -44,6 +44,10 @@ public class Taco {
         total = total.add(ingredient.getPrice());
       }
     }
+<<<<<<< HEAD
   return total;
+=======
+    return total;
+>>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
   }
 }

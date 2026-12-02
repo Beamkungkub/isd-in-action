@@ -33,7 +33,11 @@
         <input th:field="*{ingredients}" type="checkbox"
                th:value="${ingredient.id}"/>
         <span th:text="${ingredient.name}">INGREDIENT</span>
+<<<<<<< HEAD
         (<span th:text="'$' + ${ingredient.price}">$0.00</span>)<br/> 
+=======
+        (<span th:text="'$' + ${ingredient.price}">$0.00</span>)<br/>
+>>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
       </div>
       </div>
 
@@ -66,7 +70,7 @@
         (<span th:text="'$' + ${ingredient.price}">$0.00</span>)<br/>
       </div>
       </div>
-    
+
     <div class="ingredient-group" id="drinks">
       <h3>Select your drink:</h3>
       <div th:each="ingredient : ${drink}">
