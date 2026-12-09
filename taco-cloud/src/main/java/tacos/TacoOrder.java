@@ -32,6 +32,9 @@ public class TacoOrder implements Serializable {
   private Long id;
 
   private Date placedAt = new Date();
+  
+  @ManyToOne
+  private User user;
 
   @NotBlank(message="Delivery name is required")
   private String deliveryName;

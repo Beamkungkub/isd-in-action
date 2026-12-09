@@ -13,6 +13,11 @@
   <input type="submit" value="Logout"/>
   </form>
 
+  <form method="POST" th:action="@{/logout}" id="logoutForm">
+    <input type="submit" value="Logout" />
+  </form>
+
+
   <div th:if="${#lists.isEmpty(tacoOrder.tacos)}">
     <p>Your cart is currently empty.</p>
     <a th:href="@{/design}">Design your first taco!</a>

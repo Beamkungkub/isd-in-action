@@ -45,8 +45,23 @@ public class User implements UserDetails {
     return Arrays.asList(new SimpleGrantedAuthority("ROLE_USER"));
   }
 
+<<<<<<< HEAD
   @Override public boolean isAccountNonExpired() { return true; }
   @Override public boolean isAccountNonLocked() { return true; }
   @Override public boolean isCredentialsNonExpired() { return true; }
   @Override public boolean isEnabled() { return true; }
 }
+=======
+  @Override
+  public boolean isAccountNonExpired() { return true; }
+
+  @Override
+  public boolean isAccountNonLocked() { return true; }
+
+  @Override
+  public boolean isCredentialsNonExpired() { return true; }
+
+  @Override
+  public boolean isEnabled() { return true; }
+}
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
